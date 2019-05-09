@@ -1,4 +1,4 @@
 Welcome to the backup-base wiki!
 
 
-* [Setting up a standard repo](standard repo)
+* [Setting up a standard repo](standard_repo)
